@@ -1,8 +1,8 @@
 import time
 
 # Global variables for login system
-usernames = {"macdude", "misha3122", "koolsami54"}
-passwords = {"macdude": "pass1", "misha3122": "pass2", "koolsami54": "pass3"}
+usernames = {"Ethan", "Sami", "Daniel","Franklin", "Rio"}
+passwords = {"Ethan": "pass1", "Sami": "pass2", "Daniel": "pass3", "Franklin": "pass4", "Rio": "pass5"}
 valid_usernames = set() # Stores usernames that have successfully logged in
 
 def login_attempt():
